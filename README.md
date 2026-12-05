@@ -92,11 +92,15 @@ If the primary API is unavailable, set `NEXT_PUBLIC_API_BASE_URL` to one of the 
 ## ☁️ Deploy to Vercel
 
 1. Push this project to GitHub.
-2. Import the repository into Vercel.
-3. Add `BETTER_AUTH_SECRET`, `BETTER_AUTH_URL`, and the API base URL in Vercel Project Settings → Environment Variables.
-4. Set `BETTER_AUTH_URL` to the deployed domain (for example, `https://your-project.vercel.app`).
-5. **Important:** Vercel's serverless filesystem is not persistent. For production authentication, configure a persistent LibSQL/Turso database using `DATABASE_URL` and `DATABASE_AUTH_TOKEN`. The project reads both values from the environment. Do not rely on the local SQLite file for deployed accounts.
-6. Redeploy after adding environment variables.
+2. Create a new Web Service on Render.
+3. Connect with GitHub repository.
+4. Configure the build and start commands:
+-Build Command: npm install && npm run build
+-Start Command: npm start
+5. Add the required environment variables in Render → Environment Variables.
+6. Set BETTER_AUTH_URL to your deployed Render URL:
+https://bazardor-wsi5.onrender.com
+7. Deploy the application and test the website.
 
 ## 📁 Main folders
 

@@ -95,9 +95,7 @@ If the primary API is unavailable, set `NEXT_PUBLIC_API_BASE_URL` to one of the 
 2. Create a new Web Service on Render.
 3. Connect with GitHub repository.
 4. Configure the build and start commands:
--Build Command: npm install && npm run build ,
-
--Start Command: npm start
+Build Command: npm install && npm run build & Start Command: npm start
 6. Add the required environment variables in Render → Environment Variables.
 7. Set BETTER_AUTH_URL to your deployed Render URL:
 https://bazardor-wsi5.onrender.com

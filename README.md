@@ -89,7 +89,7 @@ Base URL: `https://openapi.programming-hero.com/api/bazardor`
 
 If the primary API is unavailable, set `NEXT_PUBLIC_API_BASE_URL` to one of the alternative base URLs supplied in the assignment.
 
-## ☁️ Deploy to Vercel
+## ☁️ Deploy to Render
 
 1. Push this project to GitHub.
 2. Create a new Web Service on Render.
